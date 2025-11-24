@@ -1,13 +1,15 @@
 # <Finance Flow>
 
-Modern banking dashboard that simulates an end-to-end retail account experience—open an account, manage balances, request or repay loans, and review activity in a responsive UI.
+Modern banking dashboard that simulates an end-to-end retail account experience—open an account, manage balances, request or repay loans, and review activity in a responsive UI. 
+
+![Frame 7](https://github.com/user-attachments/assets/bf796df8-692a-48bf-b4e6-e5eebe2084cd)
 
 ---
 
 ## Highlights
 - **Full account lifecycle** – open/close accounts, deposit/withdraw funds, and manage a single active loan with guardrails to prevent double borrowing.
 - **Real-time summaries** – balance tiles, contextual loan cards, and transaction history update instantly via a reducer-driven state machine.
-- **Component-driven UI** – shadcn/ui primitives, Radix under the hood, and Tailwind utility layers for consistent spacing, color, and motion.
+- **Component-driven UI** – shadcn/ui primitives, Radix under the hood, and Tailwind utility layers for consistent spacing, colour, and motion.
 - **Responsive + accessible** – layout scales from mobile to desktop (`lg:grid-cols-3` split), keyboard-friendly controls, and reduced-motion friendly transitions.
 - **Type-safe hooks** – React + TypeScript + custom hooks (`use-mobile`, `use-toast`) keep business logic predictable.
 
@@ -71,7 +73,7 @@ npm run build     # Production Vite build
 ---
 
 ## Deployment
-1. Run `npm run build` to generate the optimized `dist/` bundle.
+1. Run `npm run build` to generate the optimised `dist/` bundle.
 2. Deploy `dist/` to your preferred static host (Vercel, Netlify, Cloudflare Pages, etc.).
 3. Inside `<Finance Flow>`, go to **Project → Share** to trigger its managed publish flow if you need in-app hosting.
 
@@ -90,3 +92,5 @@ Within `<Finance Flow>`: **Project → Settings → Domains → Connect Domain**
 ---
 
 Need additional info (API integration, data persistence, or alternative branding)? Open an issue or update this README accordingly. All new brand references should continue using the `<Finance Flow>` placeholder.
+
+
