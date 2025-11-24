@@ -1,6 +1,6 @@
 # <Finance Flow>
 
-Modern banking dashboard that simulates an end-to-end retail account experience—open an account, manage balances, request or repay loans, and review activity in a responsive UI. The codebase no longer depends on Lovable services; all branding now routes through the neutral `<Finance Flow>` placeholder for portability.
+Modern banking dashboard that simulates an end-to-end retail account experience—open an account, manage balances, request or repay loans, and review activity in a responsive UI.
 
 ---
 
